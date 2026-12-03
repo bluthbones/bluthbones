@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160"><style>
+.tw{animation:tw 3s ease-in-out infinite}.tw2{animation:tw 4s ease-in-out infinite 1.5s}
+.fl{animation:fl 7s ease-in-out infinite}.fl2{animation:fl 9s ease-in-out infinite reverse}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:.95}}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+</style><defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#CDEFE2"/><stop offset="0.5" stop-color="#E6DAFF"/><stop offset="1" stop-color="#FFD6E8"/></linearGradient></defs><path d="M0 60C220 10 420 90 600 50S1000 20 1200 70V160H0Z" fill="url(#a)"/><path d="M300 108 Q300 115 307 115 Q300 115 300 122 Q300 115 293 115 Q300 115 300 108Z" fill="#fff" class="tw"/><g class="fl"><path transform="translate(600 98) scale(1.4)" d="M0 3C0-1-6-1-6 3C-6 6-2 8 0 10C2 8 6 6 6 3C6-1 0-1 0 3Z" fill="#fff"/></g><path d="M900 105 Q900 112 907 112 Q900 112 900 119 Q900 112 893 112 Q900 112 900 105Z" fill="#fff" class="tw2"/></svg>
